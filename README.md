@@ -68,7 +68,7 @@ Mean 20.0, SD 2.0, mean absolute error 1.33, 95% CI for the mean 15.0 to 25.0.
 <img width="705" height="314" alt="AdobeExpressPhotos_fc726ea155f745f5aab4481ed7439882_CopyEdited" src="https://github.com/user-attachments/assets/16670460-f2c0-416b-8025-dde4b563a726" />
 
 
-The lowest-distance treatment in the screening experiment (stop 4, tension 4, smooth) averaged 28.25, above the target. Hook position was changed from 1 to 3 to shorten the shot. Hook position was not varied in the screening experiment, so the model does not predict its effect.
+The lowest-distance treatment in the screening experiment (stop 4, tension 4, smooth) averaged 28.25, above the target. Hook position was changed from 1 to 3 to shorten the shot based off the judgement that the lower hook position would lower the distance of the shot. Hook position was not varied in the screening experiment, so the model does not predict its effect.
 
 ## 5. Conclusions and Recommendations
 1. Use tension and stop angle together for coarse range adjustment.
