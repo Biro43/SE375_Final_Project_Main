@@ -1,7 +1,7 @@
 # SE375 Project: Statapult Screening and Targeting
 CDT Jacob Biron and CDT Chad Haley, Section J2
 
-**Presentation video:** [ADD LINK]
+**Presentation video:** https://usarmywestpoint-my.sharepoint.com/:v:/r/personal/jacob_biron_westpoint_edu/Documents/Recordings/Call%20with%20Haley,%20Chad%20A%20CDT%202028-20261207_220716-Meeting%20Recording.mp4?d=w722718e3eab24b65b3114e134f640426&csf=1&web=1&e=XJFgie&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D
 
 ## 1. Problem
 Identify which Statapult settings, and which interactions, significantly affect launch distance, then use the results to hit an assigned target distance of 20.
