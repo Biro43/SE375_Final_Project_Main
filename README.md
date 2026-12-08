@@ -1,4 +1,4 @@
-# SE375 DOE Project: Statapult Screening and Targeting
+# SE375 Project: Statapult Screening and Targeting
 CDT Jacob Biron and CDT Chad Haley, Section J2
 
 **Presentation video:** [ADD LINK]
